@@ -1,0 +1,208 @@
+/* General Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #eaeaea;
+    color: #333;
+    margin: 0;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.cv-container {
+    display: flex;
+    width: 950px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* --- Left Column --- */
+.left-column {
+    background: #2c3e50; /* Dark Slate Blue */
+    color: #ecf0f1; /* Light Gray */
+    width: 40%;
+    padding: 2.5rem;
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.profile-pic img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #34495e; /* Darker Blue-Gray Border */
+    padding: 5px; /* Creates space between image and border */
+    box-sizing: border-box; /* Ensures padding is inside the width/height */
+    background-color: #fff; /* Makes the padded area white */
+}
+
+.name-block {
+    background-color: #e67e22; /* Carrot Orange */
+    padding: 1rem;
+    margin: -2rem -2.5rem 2rem -2.5rem; /* Extend to edges */
+    position: relative;
+    text-align: center;
+}
+
+.name-block h1 {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.name-block p {
+    color: #fff;
+    font-size: 0.9rem;
+    margin: 0.25rem 0 0;
+    font-weight: 500;
+}
+
+.left-column h2 {
+    color: #fff;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid #e67e22; /* Orange Underline */
+    padding-bottom: 0.5rem;
+    margin: 2rem 0 1rem 0;
+    font-weight: 600;
+}
+
+.left-column ul {
+    list-style: none;
+    padding: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+#contact ul li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.7rem;
+}
+
+#contact i {
+    color: #e67e22; /* Orange Icon */
+    width: 25px;
+    font-size: 1.1rem;
+}
+
+#objective p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #bdc3c7; /* Lighter gray for text */
+}
+
+.skill-item {
+    margin-bottom: 0.8rem;
+}
+
+.skill-rating {
+    margin-top: 0.3rem;
+}
+
+.skill-rating .dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background-color: #7f8c8d; /* Gray for empty dot */
+    border-radius: 50%;
+    margin-right: 4px;
+}
+
+.skill-rating .dot.filled {
+    background-color: #e67e22; /* Orange for filled dot */
+}
+
+#hobbies ul li {
+    margin-bottom: 0.3rem;
+}
+
+/* --- Right Column --- */
+.right-column {
+    width: 60%;
+    padding: 2.5rem;
+}
+
+.right-column h2 {
+    color: #2c3e50; /* Dark Slate Blue */
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+.right-column .item {
+    margin-bottom: 2rem;
+    padding-left: 1.5rem;
+    border-left: 3px solid #e0e0e0;
+    position: relative;
+}
+
+.right-column .item::before {
+    content: '';
+    position: absolute;
+    left: -11px; /* (_border-width/2 + _width/2) * -1 */
+    top: 0;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #e67e22; /* Orange Dot */
+    border: 3px solid #fff; 
+}
+
+
+.right-column h3 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #34495e;
+    margin: 0 0 0.2rem 0;
+}
+
+.right-column .sub-heading {
+    font-weight: 600;
+    color: #e67e22; /* Orange Sub-heading */
+    margin: 0 0 0.5rem 0;
+    font-size: 0.9rem;
+}
+
+.right-column p {
+    margin: 0.3rem 0;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.right-column ul {
+    padding-left: 1.2rem;
+    list-style: square;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-top: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+    body {
+        padding: 0;
+    }
+    .cv-container {
+        flex-direction: column;
+        width: 100%;
+        border-radius: 0;
+    }
+    .left-column, .right-column {
+        width: auto;
+    }
+    .name-block {
+        margin: -2rem -1.5rem 2rem -1.5rem;
+    }
+}
